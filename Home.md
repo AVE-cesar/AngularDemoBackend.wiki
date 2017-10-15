@@ -1,5 +1,13 @@
 Welcome to the AngularDemoBackend wiki!
 
-## the login page
+## The login page
 
 [[https://github.com/AVE-cesar/AngularDemoBackend/blob/master/images/login.png|alt=login page]]
+
+## An entity search page
+
+[[https://github.com/AVE-cesar/AngularDemoBackend/blob/master/images/entitySearchPage.png|alt=entity search page]]
+
+## An entity edit page
+
+[[https://github.com/AVE-cesar/AngularDemoBackend/blob/master/images/entityEditPage.png|alt=entity edit page]]
