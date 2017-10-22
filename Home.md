@@ -2,7 +2,7 @@ Welcome to the AngularDemoBackend wiki!
 
 ## database model
 
-[[https://github.com/AVE-cesar/AngularDemoBackend/blob/master/images/databasemodel.png|alt=database model]]
+[[https://github.com/AVE-cesar/AngularDemoBackend/blob/master/images/databaseModel.png|alt=database model]]
 
 ## The login page
 
