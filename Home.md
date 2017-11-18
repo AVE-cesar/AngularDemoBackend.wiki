@@ -1,7 +1,7 @@
 Welcome to the AngularDemoBackend wiki!
 
-* Screenshots
 * Use cases
+* Screenshots
 
 ## database model
 
