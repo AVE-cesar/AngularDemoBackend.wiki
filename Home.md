@@ -1,5 +1,8 @@
 Welcome to the AngularDemoBackend wiki!
 
+* Screenshots
+* Use cases
+
 ## database model
 
 [[https://github.com/AVE-cesar/AngularDemoBackend/blob/master/images/databaseModel.png|alt=database model]]
