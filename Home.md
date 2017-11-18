@@ -1,6 +1,6 @@
 Welcome to the AngularDemoBackend wiki!
 
-* Use cases
+* [Use cases](https://github.com/AVE-cesar/AngularDemoBackend/wiki/Use-cases)
 * Screenshots
 
 ## database model
